@@ -1,4 +1,4 @@
-= TintedThemingSwift Documentation
+= TintedThemingSwift
 :toc:
 :toclevels: 3
 :source-highlighter: highlight.js
